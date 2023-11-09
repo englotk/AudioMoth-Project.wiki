@@ -3,7 +3,10 @@
 ![image](https://github.com/englotk/AudioMoth-Project/assets/12970383/c24d9a56-65be-4157-8168-0fdc21266c52)
 
 ## Eco/Bio Acoustic Research
+https://raw.githubusercontent.com/bugg-resources/bugg-handover/master/bugg-handover.pdf
+
 https://www.youtube.com/watch?v=Rg8iNB4u5-U
+
 https://www.youtube.com/watch?v=oJ4zY_OOVG8
 
 ## Existing Audio Hardware Products
@@ -12,17 +15,24 @@ https://www.bugg.xyz/
 https://solo-system.github.io/home.html
 
 https://www.openacousticdevices.info/audiomoth
+
 https://www.wildlifeacoustics.com/
+
 https://www.frontierlabs.com.au/
+
 https://www.birds.cornell.edu/ccb/swift/
 
 ## Acoustic Software and Frameworks
 https://arbimon.rfcx.org/
+
 https://github.com/rfcx/rfcx-sdk-python
 
 ## Connected Hardware
 https://www.aliexpress.com/item/1005002821206872.html
+
 https://omzlo.com/articles/the-piwatcher
+
 https://www.jeffgeerling.com/blog/2022/using-4g-lte-wireless-modems-on-raspberry-pi
+
 https://docs.sixfab.com/docs/getting-started-with-base-hat-and-quectel-ec25-eg25-module
 
