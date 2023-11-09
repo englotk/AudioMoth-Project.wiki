@@ -45,6 +45,10 @@ https://github.com/kahst/BirdNET-Analyzer
 
 https://github.com/mcguirepr89/BirdNET-Pi
 
+https://ravensoundsoftware.com/software/raven-lite/
+
+https://www.audacityteam.org/
+
 ## Connected Hardware
 https://www.aliexpress.com/item/1005002821206872.html
 
@@ -57,4 +61,3 @@ https://docs.sixfab.com/docs/getting-started-with-base-hat-and-quectel-ec25-eg25
 https://www.hifiberry.com/
 
 https://spellfoundry.com/product/sleepy-pi/
-
