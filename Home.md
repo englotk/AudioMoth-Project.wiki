@@ -1,0 +1,23 @@
+# Welcome to the AudioMoth-Project wiki!
+##
+![image](https://github.com/englotk/AudioMoth-Project/assets/12970383/c24d9a56-65be-4157-8168-0fdc21266c52)
+
+## Eco/Bio Acoustic Research
+https://www.youtube.com/watch?v=Rg8iNB4u5-U
+
+## Existing Hardware Products
+https://www.bugg.xyz/
+https://solo-system.github.io/home.html
+https://www.openacousticdevices.info/audiomoth
+https://www.wildlifeacoustics.com/
+
+## Acoustic Software and Frameworks
+https://arbimon.rfcx.org/
+https://github.com/rfcx/rfcx-sdk-python
+
+## Connected Hardware
+https://www.aliexpress.com/item/1005002821206872.html
+https://omzlo.com/articles/the-piwatcher
+https://www.jeffgeerling.com/blog/2022/using-4g-lte-wireless-modems-on-raspberry-pi
+https://docs.sixfab.com/docs/getting-started-with-base-hat-and-quectel-ec25-eg25-module
+
