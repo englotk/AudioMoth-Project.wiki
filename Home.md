@@ -3,6 +3,12 @@
 ![image](https://github.com/englotk/AudioMoth-Project/assets/12970383/c24d9a56-65be-4157-8168-0fdc21266c52)
 
 ## Eco/Bio Acoustic Research
+https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13438
+
+https://www.pnas.org/doi/10.1073/pnas.2004702117
+
+https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13089
+
 https://raw.githubusercontent.com/bugg-resources/bugg-handover/master/bugg-handover.pdf
 
 https://www.youtube.com/watch?v=Rg8iNB4u5-U
