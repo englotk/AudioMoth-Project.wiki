@@ -3,6 +3,8 @@
 ![image](https://github.com/englotk/AudioMoth-Project/assets/12970383/c24d9a56-65be-4157-8168-0fdc21266c52)
 
 ## Eco/Bio Acoustic Research
+https://www.researchgate.net/publication/368683386_Good_practice_guidelines_for_long-term_ecoacoustic_monitoring_in_the_UK
+
 https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13438
 
 https://www.pnas.org/doi/10.1073/pnas.2004702117
