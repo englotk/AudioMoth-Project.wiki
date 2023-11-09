@@ -35,6 +35,8 @@ https://www.frontierlabs.com.au/
 https://www.birds.cornell.edu/ccb/swift/
 
 ## Acoustic Software and Frameworks
+https://www.birdweather.com/
+
 https://arbimon.rfcx.org/
 
 https://github.com/rfcx/rfcx-sdk-python
