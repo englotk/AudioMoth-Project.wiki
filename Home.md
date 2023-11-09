@@ -8,7 +8,9 @@ https://www.youtube.com/watch?v=oJ4zY_OOVG8
 
 ## Existing Audio Hardware Products
 https://www.bugg.xyz/
+
 https://solo-system.github.io/home.html
+
 https://www.openacousticdevices.info/audiomoth
 https://www.wildlifeacoustics.com/
 https://www.frontierlabs.com.au/
