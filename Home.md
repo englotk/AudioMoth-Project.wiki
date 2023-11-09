@@ -4,12 +4,15 @@
 
 ## Eco/Bio Acoustic Research
 https://www.youtube.com/watch?v=Rg8iNB4u5-U
+https://www.youtube.com/watch?v=oJ4zY_OOVG8
 
-## Existing Hardware Products
+## Existing Audio Hardware Products
 https://www.bugg.xyz/
 https://solo-system.github.io/home.html
 https://www.openacousticdevices.info/audiomoth
 https://www.wildlifeacoustics.com/
+https://www.frontierlabs.com.au/
+https://www.birds.cornell.edu/ccb/swift/
 
 ## Acoustic Software and Frameworks
 https://arbimon.rfcx.org/
