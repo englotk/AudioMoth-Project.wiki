@@ -16,6 +16,8 @@ https://www.youtube.com/watch?v=Rg8iNB4u5-U
 https://www.youtube.com/watch?v=oJ4zY_OOVG8
 
 ## Existing Audio Hardware Products
+https://haikubox.com/en-ca
+
 https://www.bugg.xyz/
 
 https://github.com/bugg-resources
@@ -39,6 +41,7 @@ https://github.com/rfcx/rfcx-sdk-python
 
 https://github.com/kahst/BirdNET-Analyzer
 
+https://github.com/mcguirepr89/BirdNET-Pi
 
 ## Connected Hardware
 https://www.aliexpress.com/item/1005002821206872.html
