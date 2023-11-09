@@ -54,3 +54,7 @@ https://www.jeffgeerling.com/blog/2022/using-4g-lte-wireless-modems-on-raspberry
 
 https://docs.sixfab.com/docs/getting-started-with-base-hat-and-quectel-ec25-eg25-module
 
+https://www.hifiberry.com/
+
+https://spellfoundry.com/product/sleepy-pi/
+
