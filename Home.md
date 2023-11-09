@@ -37,6 +37,9 @@ https://arbimon.rfcx.org/
 
 https://github.com/rfcx/rfcx-sdk-python
 
+https://github.com/kahst/BirdNET-Analyzer
+
+
 ## Connected Hardware
 https://www.aliexpress.com/item/1005002821206872.html
 
