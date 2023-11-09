@@ -9,14 +9,16 @@ https://www.pnas.org/doi/10.1073/pnas.2004702117
 
 https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13089
 
-https://raw.githubusercontent.com/bugg-resources/bugg-handover/master/bugg-handover.pdf
-
 https://www.youtube.com/watch?v=Rg8iNB4u5-U
 
 https://www.youtube.com/watch?v=oJ4zY_OOVG8
 
 ## Existing Audio Hardware Products
 https://www.bugg.xyz/
+
+https://github.com/bugg-resources
+
+https://raw.githubusercontent.com/bugg-resources/bugg-handover/master/bugg-handover.pdf
 
 https://solo-system.github.io/home.html
 
