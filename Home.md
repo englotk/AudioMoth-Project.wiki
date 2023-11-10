@@ -35,6 +35,10 @@ https://www.frontierlabs.com.au/
 https://www.birds.cornell.edu/ccb/swift/
 
 ## Acoustic Software and Frameworks
+### Commercial
+https://www.wildlifeacoustics.com/products/kaleidoscope-pro
+
+### Open
 https://github.com/kitzeslab/opensoundscape
 
 https://www.birdweather.com/
